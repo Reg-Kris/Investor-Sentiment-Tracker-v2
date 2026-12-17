@@ -1,40 +1,40 @@
 {
-  "timestamp": "2026-12-17T01:31:31.913Z",
+  "timestamp": "2026-12-17T15:16:59.804Z",
   "stocks": {
     "SPY": {
       "symbol": "SPY",
-      "price": 688.5700073242188,
-      "change": -1.2703763022249746,
-      "timestamp": "2026-12-17T01:31:32.220Z"
+      "price": 712.280029296875,
+      "change": 2.317029995996746,
+      "timestamp": "2026-12-17T15:16:59.989Z"
     },
     "QQQ": {
       "symbol": "QQQ",
-      "price": 626.530029296875,
-      "change": -0.8341181699770205,
-      "timestamp": "2026-12-17T01:31:33.338Z"
+      "price": 659.5689697265625,
+      "change": 3.228623533717162,
+      "timestamp": "2026-12-17T15:17:01.066Z"
     },
     "IWM": {
       "symbol": "IWM",
-      "price": 256.57000732421875,
-      "change": -1.6671799324126675,
-      "timestamp": "2026-12-17T01:31:34.460Z"
+      "price": 263.17498779296875,
+      "change": 1.792751255069885,
+      "timestamp": "2026-12-17T15:17:02.144Z"
     },
     "^VIX": {
       "symbol": "^VIX",
-      "price": 23.770000457763672,
-      "change": -6.417319626955642,
-      "timestamp": "2026-12-17T01:31:35.562Z"
+      "price": 21.360000610351562,
+      "change": -10.138829621372448,
+      "timestamp": "2026-12-17T15:17:03.283Z"
     }
   },
   "sentiment": {
-    "score": 56,
-    "label": "Neutral",
-    "timestamp": "2026-12-17T01:31:36.562Z"
+    "score": 75,
+    "label": "Bullish",
+    "timestamp": "2026-12-17T15:17:04.284Z"
   },
   "fearGreed": {
     "value": 8,
     "classification": "Extreme Fear",
-    "timestamp": "2026-12-17T01:31:36.762Z"
+    "timestamp": "2026-12-17T15:17:04.375Z"
   },
-  "putCallRatio": 1.05
+  "putCallRatio": 0.8
 }
